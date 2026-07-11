@@ -11,8 +11,8 @@ A cooking to-do list
 Build a simple AI micro-app that helps a user generate a personal cooking to-do list based on their day.
 
 A structured meal planning flow that produces:
-Breakfast/Lunch/Dinner plan
-grocery list
-Substitutions
-budget feasibility logic
+Breakfast/Lunch/Dinner plan. <br>
+grocery list.<br>
+Substitutions.<br>
+Budget feasibility logic.<br>
 
